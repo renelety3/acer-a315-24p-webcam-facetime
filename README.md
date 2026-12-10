@@ -65,3 +65,10 @@ The script creates a `FaceTime-SMBIOS-*` backup. It does not print generated ser
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+## Contributors
+
+- `renelety3`
+- `OpenCode`
+
+See [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
