@@ -61,3 +61,7 @@ The script creates a `FaceTime-SMBIOS-*` backup. It does not print generated ser
 - No OBS or extra camera software.
 - FaceTime + webcam on the source machine were confirmed working; test independently on your system.
 - Do not commit `EFI`, OpenCore `Backups`, `config.plist` backups, NVRAM dumps, panic logs, `macserial`, generated SMBIOS values, or personal diagnostic output.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
