@@ -1,0 +1,13 @@
+.DS_Store
+._*
+*.backup
+*.log
+*.panic
+*.ips
+Backups/
+backups/
+EFI/
+render-probe/
+RembrandtGfx*.kext
+RembrandtGfx*.patch
+macserial
